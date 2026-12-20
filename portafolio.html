@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portafolio Lumen</title>
+<title>Lumen IA Management</title>
 <meta name="claude:search" content="Portafolio de venta animado de Lumen IA Management. Incluye una demo en vivo donde eliges el tipo de negocio y se arma una página web, un WhatsApp con IA y una ficha de Google con estilo propio; un reel y unas historias tipo Instagram; un simulador de automatizaciones de oficina con gastos, cobros, inventario, correos y reportes; y paquetes para cotizar en una llamada.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -242,6 +242,13 @@ nav .btn{min-height:38px;padding:0 16px;font-size:14px}
 .more small{color:#55534e;font-size:14px}
 @media(max-width:860px){.more{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+/* luz sticky (de la web anterior) */
+.luz{height:230vh;position:relative;background:var(--bg)}
+.luz .pin{position:sticky;top:0;height:100vh;display:grid;place-items:center;overflow:hidden}
+.luz .lsq{position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px 0 0 -20px;background:var(--y);transform:scale(var(--s,1));will-change:transform}
+.luz h2{position:relative;font-size:clamp(40px,7vw,92px);font-weight:800;text-align:center;max-width:10em;padding-inline:16px;transition:color .3s}
+.luz.on h2{color:#0B0B0C}
+@media(prefers-reduced-motion:reduce){.luz{height:auto}.luz .pin{position:relative;height:70vh}.luz .lsq{transform:scale(60)}.luz h2{color:#0B0B0C}}
 /* paquetes */
 .pk .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
 .card{border:1px solid #2a2926;border-radius:24px;padding:26px;background:var(--bg2);transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .3s;position:relative;overflow:hidden}
@@ -340,6 +347,10 @@ footer{padding:24px max(5vw,16px);color:var(--mut);font-size:14px;display:flex;j
       <div class="frame rv"><iframe src="historias.html?auto" title="Historias de Lumen" loading="lazy"></iframe></div>
     </div>
   </div>
+</section>
+
+<section class="luz" id="luz">
+  <div class="pin"><div class="lsq" id="lsq"></div><h2>Una sola luz. Infinitas formas de usarla.</h2></div>
 </section>
 
 <section class="band ofi" id="oficina">
@@ -515,6 +526,11 @@ $("mq").innerHTML=(mqt.map(t=>`<span>${t} <b>■</b></span>`).join("")).repeat(2
 const rvo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");rvo.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
 document.querySelectorAll(".rv").forEach(el=>rvo.observe(el));
 addEventListener("scroll",()=>{const h=document.documentElement;$("sp").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+
+/* el píxel que crece (de la web anterior) */
+{const luz=$("luz"),sq=$("lsq");
+function onLuz(){if(still)return;const r=luz.getBoundingClientRect(),tot=r.height-innerHeight;const p=Math.min(1,Math.max(0,-r.top/tot));const need=Math.hypot(innerWidth,innerHeight)/40+2;const e=p<.15?0:Math.min(1,(p-.15)/.6);sq.style.setProperty("--s",(1+(need-1)*e*e*e).toFixed(3));luz.classList.toggle("on",e>.55)}
+addEventListener("scroll",onLuz,{passive:true});addEventListener("resize",onLuz);onLuz();}
 
 /* ---------- oficina ---------- */
 const fmt=n=>"$ "+Math.round(n).toLocaleString("es-CO");
