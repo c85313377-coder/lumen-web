@@ -607,7 +607,7 @@ $("more").innerHTML=[["Nómina y turnos","Recordatorios de pago y turnos del equ
 /* paquetes */
 $("cards").innerHTML=[
   ["Básico","","Para empezar a vender en internet.",["Página web a tu medida","Botón directo a WhatsApp","Lista para Google"]],
-  ["Pro","Más pedido","Para no perder ni un cliente.",["Todo el Básico","WhatsApp con IA 24/7","Agenda y recordatorios"]],
+  ["Pro","Recomendado","Para no perder ni un cliente.",["Todo el Básico","WhatsApp con IA 24/7","Agenda y recordatorios"]],
   ["Completo","","Para crecer en serio.",["Todo el Pro","Ficha de Google al día","Contenido para redes cada mes"]],
   ["Oficina inteligente","","Para que la IA lleve tu operación.",["Control de gastos","Cobros automáticos","Inventario y reportes"]]
 ].map((c,i)=>`<div class="card rv${i===1?" hi":""}"><b>${c[0]}</b>${c[1]?`<span class="tg">${c[1]}</span>`:""}<p>${c[2]}</p><ul>${c[3].map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
