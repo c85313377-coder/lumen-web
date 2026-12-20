@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tu negocio en 10 segundos</title>
-<meta name="claude:search" content="Demo interactiva de Lumen IA Management: escribes el nombre y el tipo de tu negocio y se arman en vivo una página web, un chat de WhatsApp que responde y agenda, y una ficha de Google con ese nombre, más paquetes y botón para agendar una llamada. Estilo oscuro con amarillo, animado, parecido a un configurador de producto.">
+<meta name="claude:search" content="Demo interactiva de Lumen IA Management: escribes el nombre y el tipo de tu negocio y se arman en vivo una página web, un chat de WhatsApp que responde y agenda, y una ficha de Google con ese nombre, más paquetes y botón para agendar una reunión. Estilo oscuro con amarillo, animado, parecido a un configurador de producto.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
@@ -170,15 +170,15 @@ footer{padding:22px max(5vw,16px);color:var(--mut);font-size:14px;text-align:cen
       <div class="card hi"><b>Pro</b><p>Para no perder ni un cliente.</p><ul><li>Todo el Básico</li><li>WhatsApp con IA 24/7</li><li>Agenda y recordatorios</li></ul></div>
       <div class="card"><b>Completo</b><p>Para crecer en serio.</p><ul><li>Todo el Pro</li><li>Ficha de Google al día</li><li>Contenido para redes cada mes</li></ul></div>
     </div>
-    <p class="q">Cada negocio es distinto, por eso cotizamos en una llamada o reunión, sin compromiso.</p>
+    <p class="q">Cada negocio es distinto, por eso cotizamos en una reunión, sin compromiso.</p>
   </div>
 </section>
 
 <section class="band close">
   <div class="wrap">
     <h2 id="closeT">¿Te gustó? Lo hacemos real.</h2>
-    <p>Agenda una llamada o reunión de 15 minutos: te mostramos tu demo completa y te cotizamos a la medida.</p>
-    <a class="cta" id="wa" href="https://wa.me/573147386397">Agendar llamada por WhatsApp</a>
+    <p>Agenda una reunión de 15 minutos: te mostramos tu demo completa y te cotizamos a la medida.</p>
+    <a class="cta" id="wa" href="https://wa.me/573147386397">Agendar reunión o cotizar</a>
     <small>WhatsApp 314 738 6397 · @lumeniamanagement.co</small>
   </div>
 </section>
@@ -212,7 +212,7 @@ function draw(n,t){
   $("web").innerHTML=`<div class="nav"><span>${N}</span><i></i></div><div class="pic">${v.e}</div><h4>${v.h1}</h4><p>${N} · Medellín. Reserva en segundos, a cualquier hora.</p><div class="btn">${v.cta}</div><div class="chips">${v.srv.map(s=>`<span>${s}</span>`).join("")}</div><div class="wa">${waIcon}</div>`;
   $("cav").textContent=v.e;$("cname").textContent=n;
   $("g").innerHTML=`<div class="search"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.8l-.3-.3A6.5 6.5 0 1 0 14 15.5l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>${esc(v.cat.toLowerCase())} cerca de mí</div><div class="map"><div class="pin"></div></div><h4>${N}</h4><div class="st">${v.cat} · <span class="open">Abierto ahora</span> · Medellín</div><div class="acts"><span>Llamar</span><span>Cómo llegar</span><span>WhatsApp</span><span>Sitio web</span></div><div class="posts"><span>${v.e}</span><span></span><span></span></div>`;
-  $("wa").href="https://wa.me/573147386397?text="+encodeURIComponent(`Hola Lumen, vi la demo y quiero agendar una llamada o reunión para cotizar la de mi negocio: ${n}`);
+  $("wa").href="https://wa.me/573147386397?text="+encodeURIComponent(`Hola Lumen, vi la demo y quiero agendar una reunión o cotizar la de mi negocio: ${n}`);
   $("closeT").textContent=`¿Te imaginas ${n} así? Lo hacemos real.`;
 }
 function chat(t,full){

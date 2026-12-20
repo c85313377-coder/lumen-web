@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lumen IA Management</title>
-<meta name="claude:search" content="Portafolio de venta animado de Lumen IA Management. Incluye una demo en vivo donde eliges el tipo de negocio y se arma una página web, un WhatsApp con IA y una ficha de Google con estilo propio; un reel y unas historias tipo Instagram; un simulador de automatizaciones de oficina con gastos, cobros, inventario, correos y reportes; y paquetes para cotizar en una llamada.">
+<meta name="claude:search" content="Portafolio de venta animado de Lumen IA Management. Incluye una demo en vivo donde eliges el tipo de negocio y se arma una página web, un WhatsApp con IA y una ficha de Google con estilo propio; un reel y unas historias tipo Instagram; un simulador de automatizaciones de oficina con gastos, cobros, inventario, correos y reportes; y paquetes para cotizar en una reunión.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Playfair+Display:wght@700&family=Oswald:wght@600&display=swap" rel="stylesheet">
@@ -292,7 +292,7 @@ footer{padding:24px max(5vw,16px);color:var(--mut);font-size:14px;display:flex;j
 <nav>
   <a class="brand" href="#inicio"><svg><use href="#logo"/></svg>Lumen IA</a>
   <ul><li><a href="#demo">Demo en vivo</a></li><li><a href="#ver">Ver en acción</a></li><li><a href="#oficina">IA en tu oficina</a></li><li><a href="#paquetes">Paquetes</a></li></ul>
-  <a class="btn" href="#agenda">Agenda tu llamada</a>
+  <a class="btn" href="#agenda">Agenda una reunión o cotiza</a>
   <i id="sp"></i>
 </nav>
 
@@ -376,16 +376,16 @@ footer{padding:24px max(5vw,16px);color:var(--mut);font-size:14px;display:flex;j
     <p class="kick rv"><i></i>Paquetes</p>
     <h2 class="h2 rv">A la medida de tu negocio.</h2>
     <div class="grid" id="cards"></div>
-    <p class="q rv">Cada negocio es distinto, por eso cotizamos en una llamada o reunión, sin compromiso.</p>
+    <p class="q rv">Cada negocio es distinto, por eso cotizamos en una reunión, sin compromiso.</p>
   </div>
 </section>
 
 <section class="band close" id="agenda">
   <i class="sq" style="left:8%;animation-delay:0s"></i><i class="sq" style="left:30%;animation-delay:-4s;width:30px;height:30px"></i><i class="sq" style="left:62%;animation-delay:-8s"></i><i class="sq" style="left:85%;animation-delay:-2s;width:40px;height:40px"></i>
   <div class="wrap">
-    <h2 id="closeT">Agenda tu llamada.</h2>
-    <p>15 minutos, en llamada o en reunión: te mostramos tu demo completa y te cotizamos a la medida.</p>
-    <a class="btn mag" id="wa" href="https://wa.me/573147386397?text=Hola%20Lumen%2C%20quiero%20agendar%20una%20llamada%20o%20reuni%C3%B3n%20para%20cotizar">Agendar llamada por WhatsApp</a>
+    <h2 id="closeT">Agenda una reunión o cotiza.</h2>
+    <p>Una reunión de 15 minutos: te mostramos tu demo completa y te cotizamos a la medida.</p>
+    <a class="btn mag" id="wa" href="https://wa.me/573147386397?text=Hola%20Lumen%2C%20quiero%20agendar%20una%20reuni%C3%B3n%20o%20cotizar">Agendar reunión o cotizar</a>
     <small>WhatsApp 314 738 6397 · @lumeniamanagement.co</small>
   </div>
 </section>
@@ -435,8 +435,8 @@ function draw(k,name){
   g.classList.add("in-anim");
   typeInto($("sq"),v.s);
   const n=name||v.n;
-  $("wa").href="https://wa.me/573147386397?text="+encodeURIComponent(`Hola Lumen, vi el portafolio y quiero agendar una llamada o reunión para cotizar la de mi negocio: ${n}`);
-  $("closeT").textContent=`¿Te imaginas ${n} así? Agenda tu llamada.`;
+  $("wa").href="https://wa.me/573147386397?text="+encodeURIComponent(`Hola Lumen, vi el portafolio y quiero agendar una reunión o cotizar la de mi negocio: ${n}`);
+  $("closeT").textContent=`¿Te imaginas ${n} así? Agenda una reunión o cotiza.`;
 }
 async function typeInto(el,txt){const id=++typeInto.k;el.textContent="";for(const ch of txt){if(id!==typeInto.k)return;el.textContent+=ch;await wait(45)}}
 typeInto.k=0;
