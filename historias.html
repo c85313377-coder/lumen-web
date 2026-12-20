@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lumen en historias</title>
+<meta name="claude:search" content="Portafolio de venta de Lumen IA Management en formato de historias de Instagram: pantallas verticales que avanzan solas o con un toque, con barras de progreso arriba y animaciones. Explica el problema, los servicios de página web, WhatsApp 24/7 y Google, cómo trabajan y cómo pedir una demo gratis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0B0B0C;--ink:#F4F1EA;--mut:#9a978f;--y:#FFD400}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:#050505;color:var(--ink);font:16px/1.45 "Inter Tight",system-ui,-apple-system,sans-serif;display:grid;place-items:center;overflow:hidden;-webkit-font-smoothing:antialiased}
+h1,h2{margin:0;letter-spacing:-.035em;line-height:1.02;font-weight:800}
+p{margin:0}
+.dev{position:relative;width:min(100vw,calc(100dvh*9/16),460px);height:min(100dvh,calc(min(100vw,460px)*16/9));background:var(--bg);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.bars{position:absolute;top:max(12px,env(safe-area-inset-top));left:12px;right:12px;display:flex;gap:4px;z-index:5}
+.bars span{flex:1;height:3px;border-radius:3px;background:rgba(244,241,234,.25);overflow:hidden}
+.bars i{display:block;height:100%;width:0;background:var(--ink)}
+.who{position:absolute;top:calc(max(12px,env(safe-area-inset-top)) + 14px);left:14px;display:flex;gap:9px;align-items:center;z-index:5;font-weight:700;font-size:14px}
+.who svg{width:30px;height:30px;border-radius:50%}
+.who small{color:var(--mut);font-weight:500}
+.s{position:absolute;inset:0;padding:96px 26px 120px;display:flex;flex-direction:column;justify-content:center;gap:18px;opacity:0;pointer-events:none;transition:opacity .35s}
+.s.on{opacity:1;pointer-events:auto}
+.s h1{font-size:clamp(34px,10vw,50px)}
+.s h2{font-size:clamp(28px,8.4vw,42px)}
+.s p{font-size:clamp(16px,4.4vw,19px);color:#cfcbc2}
+.y{color:var(--y)}
+.light{background:var(--ink);color:#0B0B0C}.light p{color:#45433e}
+.yel{background:var(--y);color:#0B0B0C}.yel p{color:#2a2610}
+.on .a{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+.on .a:nth-child(2){animation-delay:.15s}.on .a:nth-child(3){animation-delay:.3s}.on .a:nth-child(4){animation-delay:.45s}.on .a:nth-child(5){animation-delay:.6s}
+@keyframes up{from{transform:translateY(28px);opacity:0}}
+.big{font-size:clamp(72px,24vw,120px);font-weight:800;letter-spacing:-.05em;line-height:.9}
+.clock{font-size:clamp(64px,20vw,104px);font-weight:800;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.bub{align-self:flex-start;max-width:85%;background:#1f2c25;color:#eef3ef;padding:10px 13px;border-radius:14px;border-top-left-radius:4px;font-size:15px}
+.bub.out{align-self:flex-end;background:#1e5a3c;border-radius:14px;border-top-right-radius:4px}
+.bub small{display:block;text-align:right;font-size:11px;color:#a9c9b4}
+.mark{width:clamp(120px,38vw,170px);aspect-ratio:1}
+.on .mark .sq{animation:drop .9s .3s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes drop{from{transform:translateY(-300px)}}
+.on .mark .v{animation:grow .7s cubic-bezier(.2,.8,.2,1) both;transform-origin:342px 936px}
+.on .mark .h{animation:grow2 .6s .2s cubic-bezier(.2,.8,.2,1) both;transform-origin:270px 864px}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes grow2{from{transform:scaleX(0)}}
+.mini{background:#fff;color:#141414;border-radius:22px;padding:14px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.mini .pic{height:120px;border-radius:14px;background:radial-gradient(circle at 70% 30%,#ffe9a8,transparent 45%),linear-gradient(150deg,#2b4a3d,#122019)}
+.mini b{display:block;font-size:18px;margin:10px 0 4px;letter-spacing:-.02em}
+.mini span{display:block;height:36px;border-radius:10px;background:#141414;color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center;margin-top:10px}
+.gc{background:#fff;color:#1f1f1f;border-radius:22px;padding:16px}
+.gc b{font-size:18px}
+.gc .st{font-size:13px;color:#70757a}
+.gc .op{color:#188038;font-weight:600}
+.gc .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.gc .acts span{font-size:12px;padding:6px 10px;border:1px solid #dadce0;border-radius:999px;color:#0b57d0;font-weight:600}
+.list{display:grid;gap:10px}
+.list div{display:flex;gap:12px;align-items:flex-start;font-size:17px;font-weight:600}
+.list i{flex:none;width:10px;height:10px;background:var(--y);margin-top:7px}
+.light .list i{background:#0B0B0C}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:9px 13px;border-radius:999px;background:#1a1a1c;border:1px solid #2a2926;font-size:14px;font-weight:600;animation:up .6s both}
+.steps{display:grid;gap:14px}
+.steps div{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start}
+.steps em{font-style:normal;width:34px;height:34px;display:grid;place-items:center;background:#0B0B0C;color:var(--ink);font-weight:800}
+.steps b{display:block;font-size:18px}
+.steps p{font-size:15px}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:54px;border-radius:999px;background:#0B0B0C;color:var(--ink);font-weight:700;font-size:17px;text-decoration:none;padding:0 26px;position:relative;z-index:6}
+.cta:focus-visible,.nav button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.tap{position:absolute;top:80px;bottom:0;width:38%;z-index:4;background:none;border:0;cursor:pointer}
+.tap.l{left:0}.tap.r{right:0;width:62%}
+.nav{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;display:flex;justify-content:space-between;padding:0 14px;z-index:6;pointer-events:none}
+.nav button{pointer-events:auto;min-width:44px;min-height:44px;border-radius:999px;border:1px solid rgba(244,241,234,.25);background:rgba(11,11,12,.55);color:var(--ink);font:600 14px "Inter Tight",sans-serif;padding:0 14px;cursor:pointer;backdrop-filter:blur(8px)}
+.hint{position:absolute;bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));left:0;right:0;text-align:center;font-size:12px;color:var(--mut);z-index:5}
+.light~.nav button,.dev.lt .nav button{color:#0B0B0C;border-color:rgba(11,11,12,.25);background:rgba(244,241,234,.6)}
+@media(min-width:520px){.dev{border-radius:24px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 1080 1080"><rect width="1080" height="1080" fill="#0B0B0C"/><rect x="270" y="144" width="144" height="792" fill="#F4F1EA"/><rect x="270" y="792" width="558" height="144" fill="#F4F1EA"/><rect x="522" y="522" width="180" height="180" fill="#FFD400"/></symbol></svg>
+
+<main class="dev" id="dev" aria-roledescription="historias">
+  <div class="bars" id="bars"></div>
+  <div class="who"><svg><use href="#logo"/></svg><span>lumeniamanagement.co <small>· Medellín</small></span></div>
+
+  <section class="s">
+    <p class="a">Pregunta honesta:</p>
+    <h1 class="a">¿Tu negocio contesta a las <span class="y">11:47 p. m.?</span></h1>
+    <p class="a">Porque tus clientes sí escriben a esa hora.</p>
+  </section>
+
+  <section class="s">
+    <div class="clock a" id="clk">11:47</div>
+    <div class="bub a">Hola, ¿tienen cita para mañana?<small>11:47 p. m.</small></div>
+    <p class="a">Si nadie responde, ese cliente le escribe al negocio de al lado.</p>
+  </section>
+
+  <section class="s light">
+    <svg class="mark a" viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="240" fill="#0B0B0C"/><rect class="v" x="270" y="144" width="144" height="792" fill="#F4F1EA"/><rect class="h" x="270" y="792" width="558" height="144" fill="#F4F1EA"/><rect class="sq" x="522" y="522" width="180" height="180" fill="#FFD400"/></svg>
+    <h1 class="a">Lumen pone la IA a trabajar en tu negocio.</h1>
+    <p class="a">Día y noche. Sin descansos. Sin que tú muevas un dedo.</p>
+  </section>
+
+  <section class="s">
+    <p class="a y"><b>Página web</b></p>
+    <h2 class="a">Una web que vende mientras duermes.</h2>
+    <div class="mini a"><div class="pic"></div><b>Café Origen</b><small>Reserva tu mesa en segundos.</small><span>Reservar mesa</span></div>
+    <p class="a" style="font-size:13px;color:#77746c">Negocio de ejemplo</p>
+  </section>
+
+  <section class="s">
+    <p class="a y"><b>WhatsApp con IA</b></p>
+    <h2 class="a">Responde y agenda. 24/7.</h2>
+    <div class="bub a">¿Tienen cita para mañana?<small>11:47 p. m.</small></div>
+    <div class="bub out a">¡Hola! Sí. Tengo a las 10:00 a. m. o 2:30 p. m. ¿Cuál te sirve?<small>11:47 p. m.</small></div>
+    <div class="bub out a">Listo ✅ Quedaste agendado. Te recuerdo un día antes.<small>11:48 p. m.</small></div>
+  </section>
+
+  <section class="s light">
+    <p class="a"><b>Google y redes</b></p>
+    <h2 class="a">Que te encuentren primero.</h2>
+    <div class="gc a"><b>Estudio Nativa</b><div class="st">Peluquería · <span class="op">Abierto ahora</span></div><div class="acts"><span>Llamar</span><span>Cómo llegar</span><span>WhatsApp</span></div></div>
+    <p class="a">Ficha de Google al día y contenido para redes hecho con IA. <span style="font-size:13px;color:#77746c">(Ejemplo)</span></p>
+  </section>
+
+  <section class="s">
+    <div class="big a y">∞</div>
+    <h2 class="a">Capacidades casi infinitas.</h2>
+    <div class="chips a" id="chips"></div>
+  </section>
+
+  <section class="s light">
+    <h2 class="a">Así de simple.</h2>
+    <div class="steps a">
+      <div><em>1</em><span><b>Analizamos tu negocio</b><p>Sin costo.</p></span></div>
+      <div><em>2</em><span><b>Te mostramos tu demo</b><p>Gratis, con tu nombre y tus servicios.</p></span></div>
+      <div><em>3</em><span><b>Lo dejamos funcionando</b><p>Y lo mejoramos cada mes.</p></span></div>
+    </div>
+  </section>
+
+  <section class="s">
+    <h2 class="a">Paquetes a tu medida.</h2>
+    <div class="list a">
+      <div><i></i><span><b>Básico</b><br><span style="font-weight:500;color:#cfcbc2">Tu página web.</span></span></div>
+      <div><i></i><span><b>Pro</b><br><span style="font-weight:500;color:#cfcbc2">Web + WhatsApp que responde y agenda 24/7.</span></span></div>
+      <div><i></i><span><b>Completo</b><br><span style="font-weight:500;color:#cfcbc2">Todo lo anterior + Google y redes cada mes.</span></span></div>
+    </div>
+    <p class="a">Cada negocio es distinto: <b class="y">cotizamos en una llamada o reunión</b>, sin compromiso.</p>
+  </section>
+
+  <section class="s yel">
+    <h1 class="a">Agenda tu llamada.</h1>
+    <p class="a">Hablamos 15 minutos, te mostramos tu demo gratis y te cotizamos a la medida. En llamada o en reunión, como prefieras.</p>
+    <div class="a"><a class="cta" href="https://wa.me/573147386397?text=Hola%20Lumen%2C%20quiero%20agendar%20una%20llamada%20o%20reuni%C3%B3n%20para%20cotizar">Agendar por WhatsApp</a></div>
+    <p class="a"><b>WhatsApp 314 738 6397</b><br>@lumeniamanagement.co</p>
+  </section>
+
+  <button class="tap l" id="prev" aria-label="Historia anterior"></button>
+  <button class="tap r" id="next" aria-label="Historia siguiente"></button>
+  <p class="hint" id="hint">Toca a la derecha para avanzar · mantén presionado para pausar</p>
+  <div class="nav"><button id="bp" aria-label="Anterior">‹</button><button id="pp" aria-label="Pausar">Pausa</button><button id="bn" aria-label="Siguiente">›</button></div>
+</main>
+
+<script>
+{
+const dev=document.getElementById("dev"),S=[...dev.querySelectorAll(".s")],bars=document.getElementById("bars");
+bars.innerHTML=S.map(()=>"<span><i></i></span>").join("");
+const B=[...bars.querySelectorAll("i")];
+document.getElementById("chips").innerHTML=["Agenda","Recordatorios","Pedidos","Catálogos","Reseñas","Cotizaciones","Reportes","Contenido IA","Domicilios","Encuestas","Y más…"].map((t,i)=>`<span style="animation-delay:${.5+i*.08}s">${t}</span>`).join("");
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const DUR=6500,AUTO=new URLSearchParams(location.search).has("auto");let i=0,t0=0,el=0,paused=still,raf;
+function show(n){
+  i=(n+S.length)%S.length;el=0;t0=performance.now();
+  S.forEach((s,k)=>s.classList.toggle("on",k===i));
+  B.forEach((b,k)=>b.style.width=k<i?"100%":"0%");
+  dev.classList.toggle("lt",S[i].classList.contains("light")||S[i].classList.contains("yel"));
+  if(i===1&&!still){const c=document.getElementById("clk");let m=47;c.textContent="11:47";clearInterval(show.iv);show.iv=setInterval(()=>{m++;if(m>52){clearInterval(show.iv);return}c.textContent="11:"+m},700)}
+}
+function tick(now){
+  if(!paused){el+=now-t0;}t0=now;
+  B[i].style.width=Math.min(100,el/DUR*100)+"%";
+  if(el>=DUR){if(i<S.length-1)show(i+1);else if(AUTO)show(0);else{paused=true;pp.textContent="Ver otra vez"}}
+  raf=requestAnimationFrame(tick);
+}
+const pp=document.getElementById("pp");
+const go=d=>{if(pp.textContent==="Ver otra vez"){pp.textContent="Pausa";paused=false}show(i+d)};
+document.getElementById("next").onclick=()=>go(1);
+document.getElementById("prev").onclick=()=>go(-1);
+document.getElementById("bn").onclick=()=>go(1);
+document.getElementById("bp").onclick=()=>go(-1);
+pp.onclick=()=>{if(pp.textContent==="Ver otra vez"){paused=false;pp.textContent="Pausa";show(0);return}paused=!paused;pp.textContent=paused?"Seguir":"Pausa"};
+addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(1);if(e.key==="ArrowLeft")go(-1);if(e.key===" "){e.preventDefault();pp.click()}});
+let hold;
+for(const b of [document.getElementById("next"),document.getElementById("prev")]){
+  b.addEventListener("pointerdown",()=>{hold=setTimeout(()=>{paused=true;b.dataset.h=1},250)});
+  b.addEventListener("pointerup",e=>{clearTimeout(hold);if(b.dataset.h){delete b.dataset.h;paused=false;e.preventDefault();b.addEventListener("click",ev=>ev.stopImmediatePropagation(),{once:true,capture:true})}});
+}
+if(still)pp.textContent="Seguir";
+show(0);raf=requestAnimationFrame(tick);
+setTimeout(()=>document.getElementById("hint").style.opacity=0,5000);
+}
+</script>
+</body>
+</html>
