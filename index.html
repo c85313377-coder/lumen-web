@@ -663,17 +663,17 @@ document.querySelectorAll(".card").forEach(c=>{rvo.observe(c);c.addEventListener
 {
   const sec=document.getElementById("portafolio"),P=sec.dataset.src,O=new URL(P).origin,dlg=document.getElementById("muestra");
   const marco=(src,t)=>{const f=document.createElement("iframe");f.src=src;f.title=t;f.allow="autoplay; clipboard-write; fullscreen; accelerometer; gyroscope";return f};
-  let muro=null,vista=null;
+  let muro=null,vista=null;const descansa=si=>muro?.contentWindow?.postMessage({lumen:"pausa",si},O);
   /* el muro carga un poco antes de que la persona llegue a él */
   new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();muro=marco(P+"?muro","Portafolio de Lumen");document.getElementById("muro").append(muro)},{rootMargin:"900px 0px"}).observe(sec);
   const abre=(id,color)=>{
     if(dlg.open)return;
     dlg.style.setProperty("--f",/^#[0-9a-f]{3,8}$/i.test(color)?color:"#0B0B0C");
     vista=marco(P+"?visor#"+encodeURIComponent(id),"Muestra del portafolio");dlg.append(vista);
-    dlg.showModal();document.documentElement.style.overflow="hidden";
+    dlg.showModal();document.documentElement.style.overflow="hidden";descansa(true);
     history.pushState({muestra:id},"");
   };
-  const quita=()=>{vista?.remove();vista=null;dlg.classList.remove("lista");document.documentElement.style.overflow="";if(dlg.open)dlg.close()};
+  const quita=()=>{descansa(false);vista?.remove();vista=null;dlg.classList.remove("lista");document.documentElement.style.overflow="";if(dlg.open)dlg.close()};
   const cierra=()=>{if(!vista)return;quita();if(history.state?.muestra)history.back()};
   addEventListener("message",e=>{
     if(e.origin!==O||!e.data)return;
