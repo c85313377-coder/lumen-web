@@ -265,6 +265,26 @@ nav .btn{min-height:38px;padding:0 16px;font-size:14px}
 @media(max-width:1000px){.pk .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.pk .grid{grid-template-columns:minmax(0,1fr)}}
 
+/* portafolio */
+.porta{background:var(--y);color:#0B0B0C;padding:clamp(22px,3.4vw,44px) 0 12px;display:flex;flex-direction:column;height:calc(100vh - 58px);height:calc(100svh - 58px);min-height:600px;max-height:1100px}
+.porta .cab{display:flex;align-items:flex-end;justify-content:space-between;gap:14px 40px;flex-wrap:wrap;padding:0 max(2vw,16px) clamp(16px,2vw,28px)}
+.porta .h2{max-width:none;font-size:clamp(32px,4.1vw,66px)}
+.porta .lado{display:flex;align-items:center;gap:14px 22px;flex-wrap:wrap}
+.porta .lado p{font-weight:600;font-size:clamp(17px,1.4vw,20px)}
+.porta .btn{background:#0B0B0C;color:var(--ink)}
+.porta .btn:hover{box-shadow:0 14px 40px -12px #0B0B0C}
+.porta .btn:focus-visible{outline-color:#0B0B0C}
+.muro{flex:1;min-height:0}
+.muro iframe{width:100%;height:100%;border:0;display:block;color-scheme:light}
+#muestra{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:var(--f,#0B0B0C);color:#F4F1EA;overflow:hidden}
+#muestra[open]{animation:mu .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes mu{from{opacity:0;transform:scale(.95)}}
+#muestra iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .25s;color-scheme:light}
+#muestra.lista iframe{opacity:1}
+#mx{position:absolute;right:16px;top:14px;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#F4F1EA;color:#0B0B0C;font:700 16px "Inter Tight",sans-serif;cursor:pointer}
+#muestra.lista #mx{visibility:hidden}
+.carga{position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-13px;background:var(--y);animation:blink 1.1s infinite}
+#muestra.lista .carga{display:none}
 .close{background:var(--y);color:#0B0B0C;text-align:center;overflow:hidden}
 .close h2{font-size:clamp(40px,7vw,96px);font-weight:800;max-width:14ch;margin:0 auto;position:relative}
 .close p{font-size:19px;margin:16px auto 28px;max-width:42ch;font-weight:500;position:relative}
@@ -291,7 +311,7 @@ footer{padding:24px max(5vw,16px);color:var(--mut);font-size:14px;display:flex;j
 
 <nav>
   <a class="brand" href="#inicio"><svg><use href="#logo"/></svg>Lumen IA</a>
-  <ul><li><a href="#demo">Demo en vivo</a></li><li><a href="#ver">Ver en acción</a></li><li><a href="#oficina">IA en tu oficina</a></li><li><a href="#paquetes">Paquetes</a></li></ul>
+  <ul><li><a href="#portafolio">Portafolio</a></li><li><a href="#demo">Demo en vivo</a></li><li><a href="#ver">Ver en acción</a></li><li><a href="#oficina">IA en tu oficina</a></li><li><a href="#paquetes">Paquetes</a></li></ul>
   <a class="btn" href="#agenda">Agenda una reunión</a>
   <i id="sp"></i>
 </nav>
@@ -302,7 +322,7 @@ footer{padding:24px max(5vw,16px);color:var(--mut);font-size:14px;display:flex;j
     <p class="kick rv"><i></i>Portafolio · Lumen IA Management · Medellín</p>
     <h1 class="rv">Ponemos la IA a trabajar en <span class="rot" id="rot"><span class="on">tu peluquería.</span><span>tu restaurante.</span><span>tu consultorio.</span><span>tu veterinaria.</span><span>tu oficina.</span><span>tu negocio.</span></span></h1>
     <p class="lead rv">Página web, WhatsApp que responde y agenda solo, Google, redes y automatizaciones para tu oficina. Mira cómo se vería en tu negocio, aquí mismo.</p>
-    <div class="row rv"><a class="btn mag" href="#demo">Probar la demo</a><a class="ghost" href="#oficina">Ver la IA en una oficina →</a></div>
+    <div class="row rv"><a class="btn mag" href="#demo">Probar la demo</a><a class="ghost" href="#portafolio">Ver el portafolio →</a></div>
     <div class="stats rv">
       <div><b>24/7</b><span>atención por WhatsApp</span></div>
       <div><b id="cnt">0</b><span>segundos para ver tu demo</span></div>
@@ -313,6 +333,15 @@ footer{padding:24px max(5vw,16px);color:var(--mut);font-size:14px;display:flex;j
 </header>
 
 <div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section class="porta" id="portafolio" data-src="https://lumen-portafolio.pages.dev/">
+  <div class="cab">
+    <h2 class="h2">Todo lo que la IA puede hacer por tu negocio.</h2>
+    <div class="lado"><p>Toca un recuadro y pruébalo.</p><a class="btn" href="https://lumen-portafolio.pages.dev/" target="_blank" rel="noopener">Abrir el portafolio</a></div>
+  </div>
+  <div class="muro" id="muro"></div>
+</section>
+<dialog id="muestra" aria-label="Muestra del portafolio"><button type="button" id="mx">Cerrar</button><div class="carga" aria-hidden="true"></div></dialog>
 
 <section class="band demo" id="demo">
   <div class="wrap">
@@ -628,6 +657,32 @@ $("cards").innerHTML=[
   ["Oficina inteligente","","Para que la IA lleve tu operación.",["Control de gastos","Cobros automáticos","Inventario y reportes"]]
 ].map((c,i)=>`<div class="card rv${i===1?" hi":""}"><b>${c[0]}</b>${c[1]?`<span class="tg">${c[1]}</span>`:""}<p>${c[2]}</p><ul>${c[3].map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
 document.querySelectorAll(".card").forEach(c=>{rvo.observe(c);c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")})});
+}
+
+/* ---------- portafolio: el muro y cada muestra viven en su propio enlace ---------- */
+{
+  const sec=document.getElementById("portafolio"),P=sec.dataset.src,O=new URL(P).origin,dlg=document.getElementById("muestra");
+  const marco=(src,t)=>{const f=document.createElement("iframe");f.src=src;f.title=t;f.allow="autoplay; clipboard-write; fullscreen; accelerometer; gyroscope";return f};
+  let muro=null,vista=null;
+  /* el muro carga un poco antes de que la persona llegue a él */
+  new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();muro=marco(P+"?muro","Portafolio de Lumen");document.getElementById("muro").append(muro)},{rootMargin:"900px 0px"}).observe(sec);
+  const abre=(id,color)=>{
+    if(dlg.open)return;
+    dlg.style.setProperty("--f",/^#[0-9a-f]{3,8}$/i.test(color)?color:"#0B0B0C");
+    vista=marco(P+"?visor#"+encodeURIComponent(id),"Muestra del portafolio");dlg.append(vista);
+    dlg.showModal();document.documentElement.style.overflow="hidden";
+    history.pushState({muestra:id},"");
+  };
+  const quita=()=>{vista?.remove();vista=null;dlg.classList.remove("lista");document.documentElement.style.overflow="";if(dlg.open)dlg.close()};
+  const cierra=()=>{if(!vista)return;quita();if(history.state?.muestra)history.back()};
+  addEventListener("message",e=>{
+    if(e.origin!==O||!e.data)return;
+    if(e.source===muro?.contentWindow&&e.data.lumen==="abre")abre(String(e.data.id),String(e.data.color));
+    else if(vista&&e.source===vista.contentWindow){if(e.data.lumen==="listo"){dlg.classList.add("lista");vista.focus()}else if(e.data.lumen==="cierra")cierra()}
+  });
+  addEventListener("popstate",()=>{if(vista)quita()});
+  dlg.addEventListener("cancel",e=>{e.preventDefault();cierra()});
+  document.getElementById("mx").onclick=cierra;
 }
 </script>
 </body>
